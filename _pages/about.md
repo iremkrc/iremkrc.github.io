@@ -26,13 +26,18 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 
 travel:
-  enabled: true # includes a list of travel adventures
+  enabled: false # includes a list of travel adventures
   scrollable: true # adds a vertical scroll bar if there are more than 3 travel items
   limit: 3 # leave blank to include all the travel adventures
 ---
 
-Hi, I’m İrem! I am a Master’s student in Machine Learning at the [University of Tübingen](https://uni-tuebingen.de/) and a research-oriented master's scholar at [ELIZA](https://eliza.school/). I work as a research assistant at the [ELLIS Institute Tübingen](https://institute-tue.ellis.eu/) on the AIS project, an open-source AI tutoring platform, in the team led by Wieland Brendel.
+Hi, I'm İrem! I'm finishing my master's in Machine Learning at the [University of Tübingen](https://uni-tuebingen.de/) (graduating in March 2027) and I'm a master's scholar at [ELIZA](https://eliza.school/). I'm now looking for a full-time role, ideally somewhere I can work with people to turn new technologies into solutions that are actually used.
 
-Before moving to Germany, I studied Computer Engineering at [Koç University](https://www.ku.edu.tr/) in İstanbul and spent some time in Brussels. My academic interests focus on AI Safety & Alignment and LLMs. 
+My thesis, which I’m writing at the [Health NLP Lab](https://health-nlp.com/) under the supervision of [Ali Bahrainian](https://health-nlp.com/people/ali), explores uncertainty and interpretability in large language models, with a focus on abstention.
 
-Beyond academics, I love creating content, doing sports, traveling, and living an experience-focused life. I'm also a coffee enthusiast, I love making and drinking coffee.  This website is my space to share the things I’m excited about, the experiences that shape me, and the ideas that inspire my work.
+From February 2025 to September 2026, I worked on AIS, an open-source AI tutoring platform, at the [ELLIS Institute Tübingen](https://institute-tue.ellis.eu/) in Wieland Brendel's team. I built new features into the tutor, created student models to simulate how learners use it, and tested the interface for AI safety vulnerabilities.
+
+
+Before moving to Germany, I studied Computer Engineering at [Koç University](https://www.ku.edu.tr/) in İstanbul and did an internship at [VUB](https://www.vub.be/) in Brussels. Alongside my studies, I spent two years running an AI mentorship programme at [inzva](https://inzva.com/) in İstanbul. I led a small team that matched 24 mentees with 12 mentors every year, and the programme is still going after I handed it over, which I'm really proud of.
+
+Outside of work, you'll find me doing sports, playing video games, traveling, or making yet another cup of coffee. I'm always happy to chat, so feel free to reach out!

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I have completed Intensive Technical AI Safety Course offered by [BlueDot Impact](https://bluedot.org/)!!!
+I have completed Intensive Technical AI Safety Course offered by [BlueDot Impact](https://bluedot.org/).
