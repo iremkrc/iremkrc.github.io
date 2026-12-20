@@ -23,13 +23,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/news/";
           },
-        },{id: "nav-travel",
-          title: "travel",
-          description: "A collection of my travel adventures and experiences around the world.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/travel/";
-          },
         },{id: "nav-cv",
           title: "cv",
           description: "My CV is embedded below. You can also use the PDF icon to open it in a new tab.",
@@ -64,23 +57,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-i-ran-8k-at-the-istanbul-marathon-️-️",
-          title: 'I ran 8k at the Istanbul Marathon!🏃🏻‍♀️‍➡️',
-          description: "",
-          section: "News",},{id: "news-i-walked-over-50-km-along-the-lycian-way-among-4-days-with-an-amazing-view-️",
-          title: 'I walked over 50 km along the Lycian Way among 4 days with...',
-          description: "",
-          section: "News",},{id: "news-i-completed-a-10-km-run-at-the-istanbul-half-marathon-️-️",
-          title: 'I completed a 10 km run at the Istanbul Half Marathon!🏃🏻‍♀️‍➡️',
-          description: "",
-          section: "News",},{id: "news-i-hosted-the-closing-ceremony-of-the-mentorship-program-at-inzva",
+            },},{id: "news-i-hosted-the-closing-ceremony-of-the-mentorship-program-at-inzva",
           title: 'I hosted the closing ceremony of the Mentorship Program at inzva💖',
           description: "",
           section: "News",},{id: "news-i-started-my-internship-at-the-brussels-human-robotic-research-center-brubotics-of-the-vrije-universiteit-brussel-vub-in-belgium",
           title: 'I started my internship at The Brussels Human Robotic research center (BruBotics) of...',
-          description: "",
-          section: "News",},{id: "news-i-volunteered-at-the-istanbul-half-marathon",
-          title: 'I volunteered at the Istanbul Half Marathon!📢',
           description: "",
           section: "News",},{id: "news-we-presented-our-bachelor-s-thesis-project-at-senior-design-day-of-koç-university",
           title: 'We presented our Bachelor’s thesis project at Senior Design Day of Koç University....',
@@ -111,15 +92,13 @@ ninja.data = [{
           title: 'I completed the CIVIS BIP “Novel Research and Ethics: From Neuroscience to AI”...',
           description: "",
           section: "News",},{id: "news-i-have-completed-intensive-technical-ai-safety-course-offered-by-bluedot-impact",
-          title: 'I have completed Intensive Technical AI Safety Course offered by BlueDot Impact!!!',
+          title: 'I have completed Intensive Technical AI Safety Course offered by BlueDot Impact.',
           description: "",
-          section: "News",},{id: "news-i-completed-6-hour-archery-course",
-          title: 'I completed 6-hour archery course!🏹',
+          section: "News",},{id: "news-i-have-completed-technical-ai-safety-project-offered-by-bluedot-impact",
+          title: 'I have completed Technical AI Safety Project offered by BlueDot Impact.',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/archery/";
-            },},{id: "news-i-have-completed-technical-ai-safety-project-offered-by-bluedot-impact",
-          title: 'I have completed Technical AI Safety Project offered by BlueDot Impact!',
+          section: "News",},{id: "news-started-my-master-s-thesis-at-the-health-nlp-lab-working-on-uncertainty-and-abstention-in-llms-with-ali-bahrainian",
+          title: 'Started my Master’s thesis at the Health NLP Lab, working on uncertainty and...',
           description: "",
           section: "News",},{id: "projects-llm-jailbreak-analysis-manual-and-random-search-attacks-on-smollm3-3b",
           title: 'LLM Jailbreak Analysis: Manual and Random-Search Attacks on SmolLM3-3B',
@@ -141,7 +120,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%69%72%65%6D%6B%61%72%61%63%61%63%73@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+          window.open("mailto:%69%72%65%6D%6B%61%72%61%63%61%63%73+%73%69%74%65@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-github',
@@ -156,13 +135,6 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://www.linkedin.com/in/irem-karaca", "_blank");
-        },
-      },{
-        id: 'social-youtube',
-        title: 'YouTube',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://youtube.com/@irem.karaca", "_blank");
         },
       },{
       id: 'light-theme',
